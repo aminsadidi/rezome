@@ -1,0 +1,17 @@
+ساختن یخ در VESTA با دست (حدود ۵ دقیقه)
+
+1. VESTA را باز کن
+2. File -> New Structure
+3. تب Unit cell:
+   Space group: 194  (P 63/m m c)
+   a = 4.52     c = 7.36
+4. تب Structure parameters:
+   دکمه New -> Symbol: O
+   x = 0.3333   y = 0.6667   z = 0.0625
+5. OK
+6. Objects -> Boundary  ->  x, y, z را از 0 تا 2 بگذار
+7. Edit -> Bonds -> New -> A1: O  A2: O  Max length: 2.9  -> Apply
+
+حالا حلقه های شش ضلعی یخ دیده می شود.
+هر اکسیژن به 4 اکسیژن دیگر وصل است (فاصله حدود 2.75 آنگستروم).
+هیدروژن ها را نگذاشتم چون جایشان در یخ نامنظم است.
